@@ -67,3 +67,15 @@ Do not change the current Pages configuration unless necessary and approved.
 For the current static version, edit `index.html`. Preserve the listed rank names and prices unless a change is explicitly approved.
 
 Before publishing a change, check the HTML, JavaScript, responsive layout, keyboard navigation, and reduced-motion behavior.
+
+### Static-site smoke test
+
+After changing `index.html`, verify these manually before publishing:
+
+1. Load the page and confirm all five rank cards and their displayed prices appear.
+2. Use each “Request rank” button and confirm the message names the selected rank and price; canceling share/prompt should not claim an order was placed.
+3. Open and close Player Login with the button, close control, backdrop, and Escape; confirm focus returns to the opener.
+4. Navigate with Tab and Shift+Tab, including while the dialog is open, and confirm focus stays in the dialog.
+5. Enable reduced motion and check that decorative animations and smooth scrolling are suppressed.
+
+These are manual checks, not an automated test suite.
